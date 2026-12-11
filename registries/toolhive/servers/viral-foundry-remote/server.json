@@ -1,0 +1,123 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "io.github.stacklok": {
+        "https://viralfoundry.ai/api/mcp": {
+          "custom_metadata": {
+            "author": "Viral Foundry",
+            "homepage": "https://viralfoundry.ai/assistants/",
+            "license": "Proprietary (listing repo MIT)"
+          },
+          "overview": "## Viral Foundry Remote MCP Server\n\nViral Foundry turns a short plain-English brief into finished videos, carousels and images. The hosted MCP server lets assistants make pieces, review scripts and storyboards, edit captions and the finished video, publish or schedule to 11 social networks the user already connected, and read analytics and comments. Authentication is OAuth 2.1 with PKCE and dynamic client registration (or a personal key). Plan limits and billing apply as in the studio; sign-up, payment and connecting networks stay in the web studio.",
+          "status": "Active",
+          "tags": [
+            "remote",
+            "oauth",
+            "social-media",
+            "video",
+            "content-creation",
+            "marketing",
+            "scheduling",
+            "analytics"
+          ],
+          "tier": "Community",
+          "tools": [
+            "get_insights",
+            "get_insights_history",
+            "get_totals",
+            "get_posted_overview",
+            "get_run_analytics",
+            "list_inbox",
+            "get_unread",
+            "get_run_comments",
+            "mark_comments",
+            "create_content",
+            "ideate_topics",
+            "reuse_run",
+            "upload_reference_image",
+            "get_finish_catalog",
+            "get_finish_schema",
+            "get_finish",
+            "get_finish_media",
+            "list_finish_pictures",
+            "set_finish",
+            "set_finish_section",
+            "edit_finish_element",
+            "apply_style_preset",
+            "add_finish_beat",
+            "preview_finish",
+            "render_finish",
+            "get_render_status",
+            "complete_run",
+            "get_account",
+            "estimate_cost",
+            "list_runs",
+            "get_run",
+            "get_script",
+            "get_clip_prompts",
+            "get_media",
+            "view_still",
+            "get_critique",
+            "list_topics",
+            "list_subjects",
+            "get_subject",
+            "get_captions",
+            "edit_caption",
+            "write_post_copy",
+            "set_post_options",
+            "set_cover_from_frame",
+            "generate_cover",
+            "search_music",
+            "publish_run",
+            "unschedule_run",
+            "list_scheduled",
+            "reschedule_post",
+            "cancel_scheduled_post",
+            "resolve_brief_choices",
+            "regenerate_script",
+            "relength",
+            "set_render_setup",
+            "approve_and_render",
+            "draw_storyboard",
+            "edit_storyboard_frame",
+            "keep_storyboard_frame",
+            "redraw_storyboard_frame",
+            "retry_clip",
+            "retry_clips",
+            "retry_run",
+            "refine_still",
+            "set_still_overlay",
+            "delete_slide",
+            "accept_partial",
+            "cancel_run",
+            "discard_run"
+          ]
+        }
+      }
+    }
+  },
+  "description": "Make, review, schedule and post videos, carousels and images from your assistant",
+  "icons": [
+    {
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ],
+      "src": "https://raw.githubusercontent.com/stacklok/toolhive-catalog/main/registries/toolhive/servers/viral-foundry-remote/icon.svg"
+    }
+  ],
+  "name": "io.github.stacklok/viral-foundry-remote",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://viralfoundry.ai/api/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/ViralFoundryAI/viralfoundry_mcp",
+    "source": "github"
+  },
+  "title": "Viral Foundry (Remote)",
+  "version": "1.0.0"
+}
